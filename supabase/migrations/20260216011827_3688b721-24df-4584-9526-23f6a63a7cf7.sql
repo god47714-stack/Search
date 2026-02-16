@@ -1,0 +1,1 @@
+ALTER TABLE public.force_channels ADD COLUMN show_button boolean NOT NULL DEFAULT true;
